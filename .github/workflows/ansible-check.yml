@@ -1,0 +1,30 @@
+name: Ansible Playbook Check
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  syntax-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Ansible
+        run: pip install ansible-core
+
+      - name: Syntax check first playbook
+        run: ansible-playbook --syntax-check -i localhost, first-playbook.yml
+
+      - name: Syntax check K3s playbook
+        run: ansible-playbook --syntax-check -i localhost, k3s-playbook.yml
