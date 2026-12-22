@@ -38,3 +38,41 @@ File: `k3s-playbook.yml`
 - How to read a PLAY RECAP to confirm a run succeeded.
 - How a Kubernetes pod and NodePort Service work together to serve a web page.
 - Why security group rules matter: a service can be running correctly but still unreachable until the right port is opened.
+
+
+
+
+
+
+## Continuous integration with GitHub Actions
+[![Ansible Playbook Check](https://github.com/engruju/ansible-practice/actions/workflows/ansible-check.ymlbadge.svg)](https://github.com/engruju/ansible-practice/actions/workflows/ansible-check.yml)
+This repo has a GitHub Actions workflow at `.github/workflows/ansible-check.yml.
+
+On every push to `main`, GitHub Actions:
+- Starts a fresh Ubuntu runner
+- Checks out this repo
+- Sets up Python and installs Ansible
+- Runs a syntax check on 'first-playbook.yml'
+- Runs a syntax check on 'k3s-playbook.yml'
+
+The first run passed successfully. This catches playbook syntax errors automatically before the playbooks are run against a real server.
+
+On every push to main, GitHub Actions:
+
+- Starts a fresh Ubuntu runner
+- Checks out this repo
+- Sets up Python and installs Ansible
+- Runs a syntax check on first-playbook.yml
+- Runs a syntax check on k3s-playbook.yml
+
+The first run passed successfully. This catches playbook syntax errors automatically before the playbooks are run against a real server./badge.svg)](
+[This repo has a GitHub Actions workflow at .github/workflows/ansible-check.yml.
+
+On every push to main, GitHub Actions:
+- Starts a fresh Ubuntu runner
+- Checks out this repo
+- Sets up Python and installs Ansible
+- Runs a syntax check on first-playbook.yml
+- Runs a syntax check on k3s-playbook.yml
+
+The first run passed successfully. This catches playbook syntax errors automatically before the playbooks are run against a real server.
