@@ -41,7 +41,7 @@ File: `k3s-playbook.yml`
 
 
 ## Continuous integration with GitHub Actions
-[![Ansible Playbook Check](https://github.com/engruju/ansible-practice/actions/workflows/ansible-check.ymlbadge.svg)](https://github.com/engruju/ansible-practice/actions/workflows/ansible-check.yml)
+[View the Ansible Playbook Check workflow runs](https://github.com/engruju/ansible-practice/actions/workflows/ansible-check.yml)]
 This repo has a GitHub Actions workflow at `.github/workflows/ansible-check.yml.
 
 On every push to `main`, GitHub Actions:
